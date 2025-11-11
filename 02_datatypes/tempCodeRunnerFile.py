@@ -1,0 +1,1 @@
+print(f"Does masala have ginger ? {"ginger" in masala}")
